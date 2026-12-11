@@ -53,11 +53,11 @@ The deployment procedure consists of installing the Wazuh central components, ac
 
 **Validation:** Confirm that all central services are running and the endpoint is listed as Active.
 
-<!-- Add evidence after validation:
+
 ![Network connectivity](screenshots/01-network-connectivity.png)
 ![Wazuh dashboard](screenshots/02-wazuh-dashboard.png)
 ![Active endpoint](screenshots/03-active-agent.png)
--->
+
 
 ## 2. Use Case: SSH Authentication Failures
 
@@ -69,10 +69,10 @@ The test involves manually generating failed authentication attempts, reviewing 
 
 **Result:** Pending validation. Record whether individual failures or a correlated brute-force alert were observed.
 
-<!-- Add evidence after validation:
+Add evidence after validation:
 ![SSH alerts](screenshots/04-ssh-alerts.png)
 ![SSH alert details](screenshots/05-ssh-alert-details.png)
--->
+
 
 [Incident report — INC-001](reports/INC-001-SSH-Brute-Force.md)
 
@@ -84,10 +84,10 @@ The agent is configured to monitor the directory in real time. After the initial
 
 **Result:** Pending validation. Record the observed actions, rule IDs and whether content differences were captured.
 
-<!-- Add evidence after validation:
+ Add evidence after validation:
 ![File integrity events](screenshots/06-fim-events.png)
 ![File content changes](screenshots/07-file-changes.png)
--->
+
 
 [Incident report — INC-002](reports/INC-002-File-Modification.md) | [FIM configuration example](configs/fim-config.xml)
 
